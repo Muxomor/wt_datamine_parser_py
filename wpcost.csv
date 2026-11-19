@@ -467,6 +467,7 @@ us_huckins_78ft_pt262,0,,2.3
 us_elco_80ft_pt109_boat,0,,1.7
 us_higgins_78ft_pt658,0,,2.7
 us_flagstaff_pgh1,0,,2.3
+us_pce_842_class,0,,4
 germ_garford_putilov,0,,1.0
 germ_pzkpfw_35t,0,,1.0
 germ_pzkpfw_38t_ausf_a,700,2900,1.3
@@ -658,6 +659,7 @@ mi_24p_german,1000000,380000,10
 bo_105cb2,0,,9.7
 mi_24p_german_hfs80,0,,10
 tiger_had_spain,0,,11.3
+fokker_d7,0,,1.0
 bf-109b_2,700,2900,1.3
 bf-109c_1,2100,4000,2
 bf-109e-1,10000,7900,2.3
@@ -818,7 +820,6 @@ he51b_2w,0,,1.0
 arado-196a-3,0,,1.3
 bf-109c_1_promo,0,,2
 fw-189a-1,0,,2.3
-fokker_d7,0,,1.0
 zeppelin,0,,1.0
 fw_189c_0,0,,3
 wellington_mk1c_luftwaffe,0,,2.3
@@ -1738,7 +1739,6 @@ harrier_frs1,0,,11
 f-4jk,0,,12
 mig-21_bison,0,,13.3
 cf_188a_canada,0,,12.7
-spad_13,0,,1.0
 swordfish_mk2,0,,1.0
 pby-5a_raf,0,,1.7
 intruder_mk_1,0,,2
@@ -2834,6 +2834,7 @@ mirage_f1c,720000,260000,12
 mirage_2000c_s5,780000,290000,12.3
 mirage_2000_5f,940000,350000,14.3
 rafale_c_f3,1080000,400000,15
+spad_13,0,,1.0
 d_500,0,,1.0
 d_501,700,1500,1.3
 h-75a-1_france,700,2900,1.7

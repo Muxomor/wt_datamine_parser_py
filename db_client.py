@@ -1,4 +1,5 @@
 import csv
+import os
 import requests
 import jwt
 import time
@@ -123,7 +124,29 @@ class PostgrestClient:
         result = self._post('rank_requirements', reqs_payload)
         print(f"Загружено {len(reqs_payload)} требований по рангам")
         return result
-    
+
+    def insert_in_batches(self, table: str, payload: List[Dict[str, Any]],
+                          batch_size: int = 500):
+        """Вставка больших наборов строк батчами"""
+        total = len(payload)
+        for start in range(0, total, batch_size):
+            batch = payload[start:start + batch_size]
+            try:
+                self._post(table, batch)
+            except Exception as e:
+                print(f"Ошибка вставки {table}, батч {start // batch_size + 1}: {e}")
+                raise
+            print(f"{table}: {min(start + batch_size, total)}/{total}")
+        return total
+
+    def insert_vehicle_modifications(self, payload: List[Dict[str, Any]]):
+        """Вставка модификаций техники"""
+        return self.insert_in_batches('vehicle_modifications', payload)
+
+    def insert_vehicle_modification_meta(self, payload: List[Dict[str, Any]]):
+        """Вставка метаданных модификаций техники"""
+        return self.insert_in_batches('vehicle_modification_meta', payload)
+
     def test_connection(self):
         """Тест подключения и прав доступа"""
         try:
@@ -166,12 +189,112 @@ def load_version_data(version_csv_path: str = 'version.csv') -> Optional[str]:
         return None
 
 
+def upload_modifications(client: PostgrestClient,
+                         node_map: Dict[str, int],
+                         modifications_csv: str = "vehicle_modifications.csv",
+                         meta_csv: str = "vehicle_modification_meta.csv") -> tuple:
+    """Загрузка модификаций и их метаданных после вставки nodes."""
+    if not os.path.exists(modifications_csv) or not os.path.exists(meta_csv):
+        print(
+            f"Файлы {modifications_csv} / {meta_csv} не найдены, "
+            "загрузка модификаций пропущена"
+        )
+        return 0, 0
+
+    def safe_int(value, default=0):
+        if value is None or value == "":
+            return default
+        try:
+            return int(value)
+        except (TypeError, ValueError):
+            return default
+
+    node_map_lower = {str(key).lower(): value for key, value in node_map.items()}
+
+    meta_payload = []
+    skipped_meta = 0
+    with open(meta_csv, "r", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            external_id = (row.get("node_external_id") or "").strip().lower()
+            if not external_id:
+                continue
+            if external_id not in node_map_lower:
+                skipped_meta += 1
+                continue
+            meta_payload.append({
+                "node_id": node_map_lower[external_id],
+                "talisman_cost_ge": safe_int(row.get("talisman_cost_ge")),
+                "need_buy_tier2": safe_int(row.get("need_buy_tier2")),
+                "need_buy_tier3": safe_int(row.get("need_buy_tier3")),
+                "need_buy_tier4": safe_int(row.get("need_buy_tier4")),
+            })
+
+    modifications_payload = []
+    modifications_validation = []
+    modifications_by_node: Dict[str, set] = {}
+    skipped_modifications = 0
+    with open(modifications_csv, "r", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            external_id = (row.get("node_external_id") or "").strip().lower()
+            mod_id = (row.get("mod_id") or "").strip()
+            if not external_id or not mod_id:
+                continue
+            if external_id not in node_map_lower:
+                skipped_modifications += 1
+                continue
+            req_mod_id = (row.get("req_mod_id") or "").strip() or None
+            record = {
+                "node_id": node_map_lower[external_id],
+                "mod_id": mod_id,
+                "name_ru": row.get("name_ru") or mod_id,
+                "name_en": row.get("name_en") or mod_id,
+                "image_url": row.get("image_url") or "",
+                "research_rp": safe_int(row.get("research_rp")),
+                "req_mod_id": req_mod_id,
+                "tier": safe_int(row.get("tier"), 1),
+                "category": row.get("category") or "",
+                "gui_pos_x": safe_int(row.get("gui_pos_x")),
+                "gui_pos_y": safe_int(row.get("gui_pos_y")),
+            }
+            modifications_payload.append(record)
+            modifications_validation.append((external_id, record))
+            modifications_by_node.setdefault(external_id, set()).add(mod_id)
+
+    for external_id, record in modifications_validation:
+        req_mod_id = record["req_mod_id"]
+        if req_mod_id and req_mod_id not in modifications_by_node.get(external_id, set()):
+            raise ValueError(
+                f"{external_id}/{record['mod_id']}: req_mod_id '{req_mod_id}' "
+                "отсутствует в наборе модификаций этого узла"
+            )
+
+    if skipped_meta or skipped_modifications:
+        print(
+            "Пропущено строк модификаций для отсутствующих узлов: "
+            f"meta={skipped_meta}, modifications={skipped_modifications}"
+        )
+
+    if meta_payload:
+        client.insert_vehicle_modification_meta(meta_payload)
+    else:
+        print("Нет строк vehicle_modification_meta для загрузки")
+
+    if modifications_payload:
+        client.insert_vehicle_modifications(modifications_payload)
+    else:
+        print("Нет строк vehicle_modifications для загрузки")
+
+    return len(meta_payload), len(modifications_payload)
+
+
 def upload_all_data(config: Dict[str, str],
                     merged_csv: str = "vehicles_merged.csv",
                     deps_csv: str = "dependencies.csv",
                     rank_csv: str = "rank_requirements.csv",
                     country_csv: str = "country_flags.csv",
-                    version_csv: str = "version.csv"):
+                    version_csv: str = "version.csv",
+                    modifications_csv: str = "vehicle_modifications.csv",
+                    modifications_meta_csv: str = "vehicle_modification_meta.csv"):
     """
     Полная заливка данных через PostgREST с аутентификацией парсера
     """
@@ -199,10 +322,26 @@ def upload_all_data(config: Dict[str, str],
 
     # 1) Очистка всех таблиц в правильном порядке
     print("\nОчистка таблиц...")
-    for tbl in ['node_dependencies', 'rank_requirements', 'nodes', 'nations', 'vehicle_types', 'version']:
+    for tbl in [
+        'vehicle_modifications',
+        'vehicle_modification_meta',
+        'node_dependencies',
+        'rank_requirements',
+        'nodes',
+        'nations',
+        'vehicle_types',
+        'version',
+    ]:
         try:
             client.delete_all(tbl)
         except Exception as e:
+            if tbl in ('vehicle_modifications', 'vehicle_modification_meta') and (
+                'PGRST205' in str(e) or 'Could not find the table' in str(e)
+            ):
+                print(
+                    "Таблицы модификаций не найдены. Примените миграцию "
+                    "WTExpCalc_db/migrations/001_vehicle_modifications.sql"
+                )
             print(f"Ошибка очистки таблицы {tbl}: {e}")
             raise
 
@@ -353,7 +492,22 @@ def upload_all_data(config: Dict[str, str],
     
     print(f"Обновлено {updated_count} связей parent_id")
 
-    # 10) node_dependencies
+    # 10) Модификации техники и метаданные
+    print("\nЗагрузка модификаций техники...")
+    meta_count = 0
+    mods_count = 0
+    try:
+        meta_count, mods_count = upload_modifications(
+            client,
+            node_map,
+            modifications_csv=modifications_csv,
+            meta_csv=modifications_meta_csv,
+        )
+    except Exception as e:
+        print(f"Ошибка загрузки модификаций: {e}")
+        raise
+
+    # 11) node_dependencies
     print(f"\nЗагрузка зависимостей из {deps_csv}...")
     deps = []
     
@@ -377,7 +531,7 @@ def upload_all_data(config: Dict[str, str],
     except FileNotFoundError:
         print(f"Файл {deps_csv} не найден, пропуск зависимостей")
 
-    # 11) rank_requirements
+    # 12) rank_requirements
     print(f"\nЗагрузка требований по рангам из {rank_csv}...")
     rr = []
     
@@ -418,5 +572,7 @@ def upload_all_data(config: Dict[str, str],
     print(f"   - Узлов техники: {len(nodes_payload)}")
     print(f"   - Зависимостей: {len(deps)}")
     print(f"   - Требований по рангам: {len(rr)}")
+    print(f"   - Модификаций техники: {mods_count}")
+    print(f"   - Метаданных модификаций: {meta_count}")
     print(f"   - Версия: {version_data if version_data else 'не загружена'}")
     print(f"   - Связей parent_id: {updated_count}")

@@ -9,6 +9,7 @@ from typing import Optional
 from shop_parser import ShopParser
 from localization_parser import LocalizationParser
 from wpcost_parser import WpcostParser
+from modifications_parser import ModificationsParser
 from misc_and_images_parser import MiscAndImagesParser
 from node_merger import ModernNodesMerger
 from db_client import upload_all_data as db_upload_all_data
@@ -85,8 +86,21 @@ def main(config_path: Optional[str] = None):
         except Exception as e:
             print(f"Ошибка при парсинге wpcost: {e}")
             print("Основные этапы завершены, продолжаем с misc данными...")
-        
-        # 5. Запускаем парсинг misc данных
+
+        # 5. Запускаем парсинг модификаций техники
+        print("\nЗапуск парсера модификаций...")
+        modifications_parser = ModificationsParser(config_path)
+        try:
+            modifications_parser.run(preloaded_raw=wpcost_raw)
+            print("Парсинг модификаций успешно завершен!")
+            print("Результаты сохранены в файлы:")
+            print("   - vehicle_modifications.csv")
+            print("   - vehicle_modification_meta.csv")
+        except Exception as e:
+            print(f"Ошибка при парсинге модификаций: {e}")
+            print("Основные этапы завершены, продолжаем с misc данными...")
+
+        # 6. Запускаем парсинг misc данных
         print("\nЗапуск парсера misc данных...")
         misc_parser = MiscAndImagesParser(config_path)
         
@@ -102,7 +116,7 @@ def main(config_path: Optional[str] = None):
             print(f"Ошибка при парсинге misc данных: {e}")
             print("Основные этапы завершены, продолжаем с объединением данных...")
         
-        # 6. Запускаем объединение данных
+        # 7. Запускаем объединение данных
         print("\nЗапуск объединения данных и создания зависимостей...")
         merger = ModernNodesMerger(config_path)
         
@@ -135,6 +149,8 @@ def main(config_path: Optional[str] = None):
         print("   - shop_images_fields.csv (поля image для fallback)")
         print("   - localization.csv (локализованные названия)")
         print("   - wpcost.csv (экономические данные)")
+        print("   - vehicle_modifications.csv (модификации техники)")
+        print("   - vehicle_modification_meta.csv (метаданные модификаций)")
         print("   - rank_requirements.csv (требования по рангам)")
         print("   - shop_images.csv (изображения техники)")
         print("   - country_flags.csv (флаги стран)")
@@ -145,6 +161,7 @@ def main(config_path: Optional[str] = None):
         print("   - shop_parser_debug.log (лог основного парсера)")
         print("   - localization_parser_debug.log (лог парсера локализации)")
         print("   - wpcost_parser_debug.log (лог парсера wpcost)")
+        print("   - modifications_parser_debug.log (лог парсера модификаций)")
         print("   - misc_and_images_parser_debug.log (лог парсера misc данных)")
         print("   - nodes_merger_debug.log (лог объединения данных)")
         
@@ -340,6 +357,38 @@ def main_wpcost_only(config_path: Optional[str] = None):
         sys.exit(1)
 
 
+def main_modifications_only(config_path: Optional[str] = None):
+    """
+    Запуск только парсера модификаций техники
+
+    Args:
+        config_path: Путь к конфигурационному файлу (по умолчанию 'config.txt')
+    """
+    try:
+        if config_path is None:
+            config_path = 'config.txt'
+
+        if not os.path.exists('shop.csv'):
+            print("Ошибка: Файл shop.csv не найден.")
+            print("Сначала выполните основной парсинг или используйте команду без флагов")
+            sys.exit(1)
+
+        modifications_parser = ModificationsParser(config_path)
+        modifications_parser.run()
+
+        print("\nПарсинг модификаций успешно завершен!")
+        print("Результаты сохранены в файлы:")
+        print("   - vehicle_modifications.csv")
+        print("   - vehicle_modification_meta.csv")
+
+    except KeyboardInterrupt:
+        print("\nОперация прервана пользователем")
+        sys.exit(1)
+    except Exception as e:
+        print(f"\nКритическая ошибка: {e}")
+        sys.exit(1)
+
+
 def main_misc_only(config_path: Optional[str] = None):
     """
     Запуск только парсера misc данных (требования по рангам + флаги стран)
@@ -433,11 +482,12 @@ def print_help():
     print("================================")
     print()
     print("Использование:")
-    print("  python main.py                         - полный парсинг (shop.blkx + локализация + wpcost + misc + объединение)")
+    print("  python main.py                         - полный парсинг (shop.blkx + локализация + wpcost + модификации + misc + объединение)")
     print("  python main.py --config path.txt       - полный парсинг с указанным конфигом")
     print("  python main.py --shop-only             - только парсинг shop.blkx")
     print("  python main.py --localization-only     - только парсинг локализации")
     print("  python main.py --wpcost-only           - только парсинг wpcost")
+    print("  python main.py --modifications-only    - только парсинг модификаций техники")
     print("  python main.py --misc-only             - только парсинг misc данных (ранги + флаги + изображения)")
     print("  python main.py --merge-only            - только объединение данных (требует готовые CSV)")
     print("  python main.py --db-upload              - загрузка данных в БД через PostgREST (требует готовые CSV)")
@@ -464,6 +514,8 @@ def print_help():
     print("  - shop_images_fields.csv            - поля image для fallback")
     print("  - localization.csv                  - локализованные названия")
     print("  - wpcost.csv                        - экономические данные (серебро, опыт, БР)")
+    print("  - vehicle_modifications.csv         - модификации техники")
+    print("  - vehicle_modification_meta.csv     - метаданные модификаций")
     print("  - rank_requirements.csv             - требования по рангам")
     print("  - country_flags.csv                 - флаги стран")
     print("  - shop_images.csv                   - изображения техники")
@@ -473,6 +525,7 @@ def print_help():
     print("  - shop_parser_debug.log             - подробный лог основного парсера")
     print("  - localization_parser_debug.log     - подробный лог парсера локализации")
     print("  - wpcost_parser_debug.log           - подробный лог парсера wpcost")
+    print("  - modifications_parser_debug.log    - подробный лог парсера модификаций")
     print("  - misc_and_images_parser_debug.log  - подробный лог парсера misc данных")
     print("  ℹ️  - nodes_merger_debug.log            - подробный лог объединения данных")
     print()
@@ -501,6 +554,8 @@ if __name__ == "__main__":
             main_localization_only()
         elif arg == '--wpcost-only':
             main_wpcost_only()
+        elif arg == '--modifications-only':
+            main_modifications_only()
         elif arg == '--misc-only':
             main_misc_only()
         elif arg == '--merge-only':
@@ -525,6 +580,8 @@ if __name__ == "__main__":
             main_localization_only(config_file)
         elif flag == '--wpcost-only':
             main_wpcost_only(config_file)
+        elif flag == '--modifications-only':
+            main_modifications_only(config_file)
         elif flag == '--misc-only':
             main_misc_only(config_file)
         elif flag == '--merge-only':

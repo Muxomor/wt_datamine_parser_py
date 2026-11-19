@@ -6,6 +6,18 @@ wpcost_url=https://cdn.jsdelivr.net/gh/gszabi99/War-Thunder-Datamine@master/char
 
 wpcost_fallback_urls=https://github.com/gszabi99/War-Thunder-Datamine/raw/master/char.vromfs.bin_u/config/wpcost.blkx,https://cdn.statically.io/gh/gszabi99/War-Thunder-Datamine/master/char.vromfs.bin_u/config/wpcost.blkx,https://gitcdn.xyz/repo/gszabi99/War-Thunder-Datamine/master/char.vromfs.bin_u/config/wpcost.blkx
 
+modifications_url=https://cdn.jsdelivr.net/gh/gszabi99/War-Thunder-Datamine@master/char.vromfs.bin_u/config/modifications.blkx
+modifications_fallback_urls=https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/char.vromfs.bin_u/config/modifications.blkx
+units_modifications_url=https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/lang.vromfs.bin_u/lang/units_modifications.csv
+units_modifications_fallback_urls=https://cdn.jsdelivr.net/gh/gszabi99/War-Thunder-Datamine@master/lang.vromfs.bin_u/lang/units_modifications.csv
+units_weaponry_url=https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/lang.vromfs.bin_u/lang/units_weaponry.csv
+units_weaponry_fallback_urls=https://cdn.jsdelivr.net/gh/gszabi99/War-Thunder-Datamine@master/lang.vromfs.bin_u/lang/units_weaponry.csv
+datamine_cdn_base=https://cdn.jsdelivr.net/gh/gszabi99/War-Thunder-Datamine@master/
+datamine_raw_base=https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/
+modifications_cache_dir=.cache/modifications
+modifications_prefetch_workers=8
+strict_modification_validation=true
+
 rank_url=https://cdn.jsdelivr.net/gh/gszabi99/War-Thunder-Datamine@master/char.vromfs.bin_u/config/rank.blkx
 
 rank_fallback_urls=https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/char.vromfs.bin_u/config/rank.blkx,https://raw.githack.com/gszabi99/War-Thunder-Datamine/master/char.vromfs.bin_u/config/rank.blkx
@@ -14,7 +26,7 @@ version_url=https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/refs
 
 version_fallback_urls=https://cdn.jsdelivr.net/gh/gszabi99/War-Thunder-Datamine@master/version,https://raw.githack.com/gszabi99/War-Thunder-Datamine/master/version
 
-base_url=http://192.168.0.105:8881/api
+base_url=http://192.168.1.105:8881/api
 parser_api_key=6285d1ced593a6f7b0a232fd3c68052e83f353767e7d95623f006048a8739fdb
 jwt_secret=miDDcpWOWoJ313N6x5Fq7SwEX+TXPQ799MNSjbvGY0A=
 

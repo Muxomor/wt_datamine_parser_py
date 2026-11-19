@@ -17981,6 +17981,14 @@
     сохранено/обновлено: spad_13_1 -> RU: SPAD S.XIII, EN: SPAD S.XIII (источник: spad_13_1)
     числовой суффикс: spad_13_2 -> ключ: spad_13_2 (приоритет: 10)
     сохранено/обновлено: spad_13_2 -> RU: SPAD, EN: SPAD (источник: spad_13_2)
+    _shop запись: spad_13_event_shop -> ключ: spad_13_event (приоритет: 1)
+    сохранено/обновлено: spad_13_event -> RU: SPAD S.XIII, EN: SPAD S.XIII (источник: spad_13_event_shop)
+    числовой суффикс: spad_13_event_0 -> ключ: spad_13_event_0 (приоритет: 10)
+    сохранено/обновлено: spad_13_event_0 -> RU: SPAD S.XIII, EN: SPAD S.XIII (источник: spad_13_event_0)
+    числовой суффикс: spad_13_event_1 -> ключ: spad_13_event_1 (приоритет: 10)
+    сохранено/обновлено: spad_13_event_1 -> RU: SPAD S.XIII, EN: SPAD S.XIII (источник: spad_13_event_1)
+    числовой суффикс: spad_13_event_2 -> ключ: spad_13_event_2 (приоритет: 10)
+    сохранено/обновлено: spad_13_event_2 -> RU: SPAD, EN: SPAD (источник: spad_13_event_2)
     _shop запись: hp_12_shop -> ключ: hp_12 (приоритет: 1)
     сохранено/обновлено: hp_12 -> RU: H.P.12, EN: H.P.12 (источник: hp_12_shop)
     числовой суффикс: hp_12_0 -> ключ: hp_12_0 (приоритет: 10)
@@ -31947,6 +31955,14 @@
     сохранено/обновлено: uk_cruiser_danae_class_1 -> RU: Danae, EN: Danae (источник: uk_cruiser_danae_class_1)
     числовой суффикс: uk_cruiser_danae_class_2 -> ключ: uk_cruiser_danae_class_2 (приоритет: 10)
     сохранено/обновлено: uk_cruiser_danae_class_2 -> RU: Лёгкий крейсер, EN: Light cruiser (источник: uk_cruiser_danae_class_2)
+    _shop запись: us_pce_842_class_shop -> ключ: us_pce_842_class (приоритет: 1)
+    сохранено/обновлено: us_pce_842_class -> RU: PCE-842, EN: PCE-842 (источник: us_pce_842_class_shop)
+    числовой суффикс: us_pce_842_class_0 -> ключ: us_pce_842_class_0 (приоритет: 10)
+    сохранено/обновлено: us_pce_842_class_0 -> RU: Тип PCE-842, PCE-842, EN: PCE-842-class, PCE-842 (источник: us_pce_842_class_0)
+    числовой суффикс: us_pce_842_class_1 -> ключ: us_pce_842_class_1 (приоритет: 10)
+    сохранено/обновлено: us_pce_842_class_1 -> RU: PCE-842, EN: PCE-842 (источник: us_pce_842_class_1)
+    числовой суффикс: us_pce_842_class_2 -> ключ: us_pce_842_class_2 (приоритет: 10)
+    сохранено/обновлено: us_pce_842_class_2 -> RU: Универсальный корабль, EN: Gunboat (источник: us_pce_842_class_2)
     _shop запись: cn_cm_34_shop -> ключ: cn_cm_34 (приоритет: 1)
     сохранено/обновлено: cn_cm_34 -> RU: CM34, EN: CM34 (источник: cn_cm_34_shop)
     числовой суффикс: cn_cm_34_0 -> ключ: cn_cm_34_0 (приоритет: 10)
@@ -32183,10 +32199,10 @@
     сохранено/обновлено: uk_arjun_mk1_1 -> RU: Arjun Mk 1, EN: Arjun Mk 1 (источник: uk_arjun_mk1_1)
     числовой суффикс: uk_arjun_mk1_2 -> ключ: uk_arjun_mk1_2 (приоритет: 10)
     сохранено/обновлено: uk_arjun_mk1_2 -> RU: ОБТ, EN: MBT (источник: uk_arjun_mk1_2)
-Обработано строк: 16129
-Найдено записей для локализации: 16082
-Всего ключей в словаре: 16082
-Загружено 3685 ID из shop.csv
+Обработано строк: 16137
+Найдено записей для локализации: 16090
+Всего ключей в словаре: 16090
+Загружено 3686 ID из shop.csv
 Создание маппинга локализации...
     Поиск локализации для: us_m2a4
     Прямой поиск: us_m2a4 -> RU: M2A4, EN: M2A4
@@ -33751,6 +33767,9 @@
     Поиск локализации для: us_flagstaff_pgh1
     Прямой поиск: us_flagstaff_pgh1 -> RU: USS Flagstaff, EN: USS Flagstaff
   Найдено: us_flagstaff_pgh1 -> RU: USS Flagstaff, EN: USS Flagstaff
+    Поиск локализации для: us_pce_842_class
+    Прямой поиск: us_pce_842_class -> RU: PCE-842, EN: PCE-842
+  Найдено: us_pce_842_class -> RU: PCE-842, EN: PCE-842
     Поиск локализации для: germ_garford_putilov
     Прямой поиск: germ_garford_putilov -> RU: Garford-Beute, EN: Garford-Beute
   Найдено: germ_garford_putilov -> RU: Garford-Beute, EN: Garford-Beute
@@ -34420,6 +34439,9 @@
     Поиск локализации для: tiger_had_spain
     Прямой поиск: tiger_had_spain -> RU: ▄Tigre HAD-E, EN: ▄Tigre HAD-E
   Найдено: tiger_had_spain -> RU: ▄Tigre HAD-E, EN: ▄Tigre HAD-E
+    Поиск локализации для: fokker_d7
+    Прямой поиск: fokker_d7 -> RU: Fokker D.VII, EN: Fokker D.VII
+  Найдено: fokker_d7 -> RU: Fokker D.VII, EN: Fokker D.VII
     Поиск локализации для: bf-109b_2
     Прямой поиск: bf-109b_2 -> RU: Bf 109 B-1, EN: Bf 109 B-1
   Найдено: bf-109b_2 -> RU: Bf 109 B-1, EN: Bf 109 B-1
@@ -35008,9 +35030,6 @@
     Поиск локализации для: fw-189a-1
     Прямой поиск: fw-189a-1 -> RU: Fw 189 A-1, EN: Fw 189 A-1
   Найдено: fw-189a-1 -> RU: Fw 189 A-1, EN: Fw 189 A-1
-    Поиск локализации для: fokker_d7
-    Прямой поиск: fokker_d7 -> RU: Fokker D.VII, EN: Fokker D.VII
-  Найдено: fokker_d7 -> RU: Fokker D.VII, EN: Fokker D.VII
     Поиск локализации для: zeppelin
     Прямой поиск: zeppelin -> RU: Zeppelin, EN: Zeppelin
   Найдено: zeppelin -> RU: Zeppelin, EN: Zeppelin
@@ -38122,9 +38141,6 @@
     Поиск локализации для: cf_188a_canada
     Прямой поиск: cf_188a_canada -> RU: CF-188A, EN: CF-188A
   Найдено: cf_188a_canada -> RU: CF-188A, EN: CF-188A
-    Поиск локализации для: spad_13
-    Прямой поиск: spad_13 -> RU: SPAD S.XIII, EN: SPAD S.XIII
-  Найдено: spad_13 -> RU: SPAD S.XIII, EN: SPAD S.XIII
     Поиск локализации для: swordfish_mk2
     Прямой поиск: swordfish_mk2 -> RU: Swordfish Mk.II, EN: Swordfish Mk II
   Найдено: swordfish_mk2 -> RU: Swordfish Mk.II, EN: Swordfish Mk II
@@ -41758,6 +41774,9 @@
     Поиск локализации для: rafale_c_f3
     Прямой поиск: rafale_c_f3 -> RU: Rafale C F3, EN: Rafale C F3
   Найдено: rafale_c_f3 -> RU: Rafale C F3, EN: Rafale C F3
+    Поиск локализации для: spad_13
+    Прямой поиск: spad_13 -> RU: SPAD S.XIII, EN: SPAD S.XIII
+  Найдено: spad_13 -> RU: SPAD S.XIII, EN: SPAD S.XIII
     Поиск локализации для: d_500_group
     Прямой поиск: d_500_group -> RU: D.500, EN: D.500
   Найдено: d_500_group -> RU: D.500, EN: D.500
@@ -43244,12 +43263,12 @@
     Прямой поиск: mig_21_2000_iaf -> RU: MiG-21 2000, EN: MiG-21 2000
   Найдено: mig_21_2000_iaf -> RU: MiG-21 2000, EN: MiG-21 2000
 Статистика локализации:
-  Найдено локализаций: 3685
+  Найдено локализаций: 3686
   Использован fallback: 0
-  Всего обработано: 3685
-Данные локализации (3685 записей) сохранены в localization.csv
+  Всего обработано: 3686
+Данные локализации (3686 записей) сохранены в localization.csv
 Статистика сохранения:
-  Русских локализаций: 3685
-  Английских локализаций: 3685
-  Всего записей: 3685
+  Русских локализаций: 3686
+  Английских локализаций: 3686
+  Всего записей: 3686
 Парсинг локализации завершен успешно! Создан файл localization.csv

@@ -520,6 +520,7 @@ us_huckins_78ft_pt262,2,usa,Малый флот,vehicle,premium,1,0,,,False
 us_elco_80ft_pt109_boat,2,usa,Малый флот,vehicle,premium,1,1,,,True
 us_higgins_78ft_pt658,3,usa,Малый флот,vehicle,premium,1,0,,,True
 us_flagstaff_pgh1,3,usa,Малый флот,vehicle,premium,1,1,,,True
+us_pce_842_class,4,usa,Малый флот,vehicle,premium,1,0,,,True
 germ_garford_putilov,1,germany,Наземная техника,vehicle,standard,0,0,,,True
 germ_pzkpfw_35t,1,germany,Наземная техника,vehicle,standard,0,1,,,False
 germ_pzkpfw_38t_ausf_a,1,germany,Наземная техника,vehicle,standard,0,2,germ_pzkpfw_35t,,False
@@ -743,8 +744,9 @@ mi_24p_german,6,germany,Вертолёты,vehicle,standard,0,1,mi_24d_german,,F
 bo_105cb2,5,germany,Вертолёты,vehicle,premium,0,0,,,False
 mi_24p_german_hfs80,6,germany,Вертолёты,vehicle,premium,0,0,,,False
 tiger_had_spain,7,germany,Вертолёты,vehicle,premium,0,0,,,True
-bf-109b_2,1,germany,Авиация,vehicle,standard,0,0,,,False
-bf-109c_1,1,germany,Авиация,vehicle,standard,0,1,bf-109b_2,,False
+fokker_d7,1,germany,Авиация,vehicle,standard,0,0,,,True
+bf-109b_2,1,germany,Авиация,vehicle,standard,0,1,,,False
+bf-109c_1,1,germany,Авиация,vehicle,standard,0,2,bf-109b_2,,False
 bf-109e-1,2,germany,Авиация,vehicle,standard,0,0,,,False
 bf-109e_group,2,germany,Авиация,folder,standard,0,1,bf-109e-1,,False
 bf-109e-3,2,germany,Авиация,vehicle,standard,0,1,bf-109e_group,0,False
@@ -939,8 +941,7 @@ he51b_2w,1,germany,Авиация,vehicle,premium,1,0,,,True
 arado-196a-3,1,germany,Авиация,vehicle,premium,1,1,,,True
 bf-109c_1_promo,1,germany,Авиация,vehicle,premium,1,2,,,True
 fw-189a-1,1,germany,Авиация,vehicle,premium,1,3,,,True
-fokker_d7,1,germany,Авиация,vehicle,premium,1,4,,,True
-zeppelin,1,germany,Авиация,vehicle,premium,1,5,,,True
+zeppelin,1,germany,Авиация,vehicle,premium,1,4,,,True
 fw_189c_0,2,germany,Авиация,vehicle,premium,1,0,,,False
 wellington_mk1c_luftwaffe,2,germany,Авиация,vehicle,premium,1,1,,,False
 he_112b_2,2,germany,Авиация,vehicle,premium,1,2,,,True
@@ -1977,9 +1978,8 @@ harrier_frs1,7,britain,Авиация,vehicle,premium,0,0,,,True
 f-4jk,7,britain,Авиация,vehicle,premium,0,1,,,False
 mig-21_bison,8,britain,Авиация,vehicle,premium,0,0,,,False
 cf_188a_canada,8,britain,Авиация,vehicle,premium,0,1,,,True
-spad_13,1,britain,Авиация,vehicle,premium,1,0,,,True
-swordfish_mk2,1,britain,Авиация,vehicle,premium,1,1,,,True
-pby-5a_raf,1,britain,Авиация,vehicle,premium,1,2,,,False
+swordfish_mk2,1,britain,Авиация,vehicle,premium,1,0,,,True
+pby-5a_raf,1,britain,Авиация,vehicle,premium,1,1,,,False
 intruder_mk_1,2,britain,Авиация,vehicle,premium,1,0,,,False
 beaufighter_mk1_40mm,2,britain,Авиация,vehicle,premium,1,1,,,True
 boston_mk_1,2,britain,Авиация,vehicle,premium,1,2,,,True
@@ -3189,12 +3189,13 @@ mirage_f1c,7,france,Авиация,vehicle,standard,0,1,mirage_3_group,,False
 mirage_2000c_s5,8,france,Авиация,vehicle,standard,0,0,mirage_f1c,,False
 mirage_2000_5f,8,france,Авиация,vehicle,standard,0,1,mirage_2000c_s5,,False
 rafale_c_f3,9,france,Авиация,vehicle,standard,0,0,mirage_2000_5f,,False
-d_500_group,1,france,Авиация,folder,standard,1,0,,,False
-d_500,1,france,Авиация,vehicle,standard,1,0,d_500_group,0,False
-d_501,1,france,Авиация,vehicle,standard,1,0,d_500,1,False
-h-75_france_group,1,france,Авиация,folder,standard,1,1,d_500_group,,False
-h-75a-1_france,1,france,Авиация,vehicle,standard,1,1,h-75_france_group,0,False
-h-75a-4_france,1,france,Авиация,vehicle,standard,1,1,h-75a-1_france,1,False
+spad_13,1,france,Авиация,vehicle,standard,1,0,,,True
+d_500_group,1,france,Авиация,folder,standard,1,1,,,False
+d_500,1,france,Авиация,vehicle,standard,1,1,d_500_group,0,False
+d_501,1,france,Авиация,vehicle,standard,1,1,d_500,1,False
+h-75_france_group,1,france,Авиация,folder,standard,1,2,d_500_group,,False
+h-75a-1_france,1,france,Авиация,vehicle,standard,1,2,h-75_france_group,0,False
+h-75a-4_france,1,france,Авиация,vehicle,standard,1,2,h-75a-1_france,1,False
 potez_group,2,france,Авиация,folder,standard,1,0,,,False
 potez_630,2,france,Авиация,vehicle,standard,1,0,potez_group,0,False
 potez_631,2,france,Авиация,vehicle,standard,1,0,potez_630,1,False

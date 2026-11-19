@@ -220,3 +220,15 @@ class Constants:
     VERSION_CSV_FIELDNAMES = [
         'version_number'
     ]
+
+    # Поля CSV модификаций техники
+    MODIFICATIONS_CSV_FIELDNAMES = [
+        'node_external_id', 'mod_id', 'name_ru', 'name_en', 'image_url',
+        'research_rp', 'req_mod_id', 'tier', 'category', 'gui_pos_x', 'gui_pos_y'
+    ]
+
+    # Поля CSV метаданных модификаций
+    MODIFICATION_META_CSV_FIELDNAMES = [
+        'node_external_id', 'talisman_cost_ge',
+        'need_buy_tier2', 'need_buy_tier3', 'need_buy_tier4'
+    ]

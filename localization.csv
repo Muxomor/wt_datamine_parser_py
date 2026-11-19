@@ -520,6 +520,7 @@ us_huckins_78ft_pt262,PT-262,PT-262
 us_elco_80ft_pt109_boat,PT-109,PT-109
 us_higgins_78ft_pt658,PT-658,PT-658
 us_flagstaff_pgh1,USS Flagstaff,USS Flagstaff
+us_pce_842_class,PCE-842,PCE-842
 germ_garford_putilov,Garford-Beute,Garford-Beute
 germ_pzkpfw_35t,Pz.35(t),Pz.35(t)
 germ_pzkpfw_38t_ausf_a,Pz.38(t) A,Pz.38(t) A
@@ -743,6 +744,7 @@ mi_24p_german,◊Mi-24P,◊Mi-24P
 bo_105cb2,BO 105 CB-2,BO 105 CB-2
 mi_24p_german_hfs80,◄Mi-24P HFS 80,◄Mi-24P HFS 80
 tiger_had_spain,▄Tigre HAD-E,▄Tigre HAD-E
+fokker_d7,Fokker D.VII,Fokker D.VII
 bf-109b_2,Bf 109 B-1,Bf 109 B-1
 bf-109c_1,Bf 109 C-1,Bf 109 C-1
 bf-109e-1,Bf 109 E-1,Bf 109 E-1
@@ -939,7 +941,6 @@ he51b_2w,He 51 B-2/H,He 51 B-2/H
 arado-196a-3,Ar 196 A-3,Ar 196 A-3
 bf-109c_1_promo,Bf 109 C-1,Bf 109 C-1
 fw-189a-1,Fw 189 A-1,Fw 189 A-1
-fokker_d7,Fokker D.VII,Fokker D.VII
 zeppelin,Zeppelin,Zeppelin
 fw_189c_0,Fw 189 C,Fw 189 C
 wellington_mk1c_luftwaffe,▀Wellington Mk.Ic,▀Wellington Mk Ic
@@ -1977,7 +1978,6 @@ harrier_frs1,Sea Harrier FRS.1,Sea Harrier FRS.1
 f-4jk,F-4J(UK) Phantom II,F-4J(UK) Phantom II
 mig-21_bison,▄MiG-21 Bison,▄MiG-21 Bison
 cf_188a_canada,CF-188A,CF-188A
-spad_13,SPAD S.XIII,SPAD S.XIII
 swordfish_mk2,Swordfish Mk.II,Swordfish Mk II
 pby-5a_raf,▄Catalina Mk. IIIa,▄Catalina Mk IIIa
 intruder_mk_1,▄Havoc Mk.I,▄Havoc Mk I
@@ -3189,6 +3189,7 @@ mirage_f1c,Mirage F1C,Mirage F1C
 mirage_2000c_s5,Mirage 2000C-S5,Mirage 2000C-S5
 mirage_2000_5f,Mirage 2000-5F,Mirage 2000-5F
 rafale_c_f3,Rafale C F3,Rafale C F3
+spad_13,SPAD S.XIII,SPAD S.XIII
 d_500_group,D.500,D.500
 d_500,D.500,D.500
 d_501,D.501,D.501

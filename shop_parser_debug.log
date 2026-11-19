@@ -1,4 +1,4 @@
-Данные wpcost для колонок загружены: 1012 premium, 2389 standard, 71 неоднозначных (fallback на shop флаги)
+Данные wpcost для колонок загружены: 1013 premium, 2390 standard, 71 неоднозначных (fallback на shop флаги)
 Запуск парсера shop.blkx...
 Порог для определения премиумных колонок: 20.0%
 Обработка slave-юнитов: отключена
@@ -49,6 +49,7 @@
       Найден аномальный элемент в группе: uk_garford_putilov_event
     УДАЛЕНА ГРУППА: uk_entente_group (группа с аномальными элементами)
     УДАЛЕН: uk_challenger_II_yt_cup_2019 (аномальное окончание/начало)
+    УДАЛЕН: spad_13_event (аномальное окончание/начало)
   Очистка страны: japan
   Очистка страны: china
     УДАЛЕН: cn_ztz_96a_race (аномальное окончание/начало)
@@ -58,7 +59,7 @@
     УДАЛЕН: md_460_yt_cup_2019 (аномальное окончание/начало)
   Очистка страны: sweden
   Очистка страны: israel
-Очистка завершена. Удалено элементов: 39
+Очистка завершена. Удалено элементов: 40
 Подробный список удаленных элементов:
   - usa/Наземная техника/column_5/us_m3a1_stuart_nvidia (аномальное окончание/начало)
   - usa/Наземная техника/column_5/us_m551_football (аномальное окончание/начало)
@@ -96,6 +97,7 @@
   - ussr/Малый флот/column_4/ussr_pr_206_race (аномальное окончание/начало)
   - britain/Наземная техника/column_6/uk_entente_group (группа с аномальными элементами)
   - britain/Наземная техника/column_6/uk_challenger_II_yt_cup_2019 (аномальное окончание/начало)
+  - britain/Авиация/column_6/spad_13_event (аномальное окончание/начало)
   - china/Наземная техника/column_5/cn_ztz_96a_race (аномальное окончание/начало)
   - china/Авиация/column_5/ucav_wing_loong_i (аномальное окончание/начало)
   - france/Авиация/column_6/md_460_yt_cup_2019 (аномальное окончание/начало)
@@ -2241,7 +2243,7 @@
         ОТЛАДКА: get_group_items добавлен f_16d_block_40_barak_2 с order=0
         ОТЛАДКА: get_group_items добавлен f_16i_sufa с order=1
 Найдено master-slave пар: 10
-Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_m3_launcher', 'fr_samp_t_launcher', 'jp_type_03_chusam_launcher', 'sw_nasams_launcher', 'it_samp_t_launcher', 'us_nasams_launcher', 'us_sl_amraam_launcher', 'jp_type_81_tansam_launcher'}
+Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_samp_t_launcher', 'us_nasams_launcher', 'jp_type_03_chusam_launcher', 'uk_sky_sabre_launcher', 'fr_samp_t_launcher', 'us_sl_amraam_launcher', 'sw_nasams_launcher', 'germ_iris_slm_launcher'}
   us_sl_amraam_fcs -> us_sl_amraam_launcher
   us_nasams_fcs -> us_nasams_launcher
   germ_iris_slm_fcs -> germ_iris_slm_launcher
@@ -3646,7 +3648,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Техника us_ashville_class_douglas, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_ashville_class_douglas с предшественником '', статус: premium
     Столбец 3: обработано 7 элементов
-      ОТЛАДКА: Премиум техники в колонке: 4/4 = 1.00, порог: 0.2
+      ОТЛАДКА: Премиум техники в колонке: 5/5 = 1.00, порог: 0.2
     Столбец 4 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
       ОТЛАДКА: Техника us_huckins_78ft_pt262, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_huckins_78ft_pt262 с предшественником '', статус: premium
@@ -3656,8 +3658,10 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Добавлена техника us_higgins_78ft_pt658 с предшественником '', статус: premium
       ОТЛАДКА: Техника us_flagstaff_pgh1, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_flagstaff_pgh1 с предшественником '', статус: premium
-    Столбец 4: обработано 4 элементов
-Обработано 521 элементов для usa
+      ОТЛАДКА: Техника us_pce_842_class, predecessor='', rankPosXY=None, premium=True
+      ОТЛАДКА: Добавлена техника us_pce_842_class с предшественником '', статус: premium
+    Столбец 4: обработано 5 элементов
+Обработано 522 элементов для usa
 Обработка страны: germany
   Обработка типа: Наземная техника, столбцов: 7
         ОТЛАДКА: get_group_items добавлен germ_pzkpfw_38t_ausf_F с order=0
@@ -4317,8 +4321,10 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
         ОТЛАДКА: get_group_items добавлен me-163b-0 с order=1
         ОТЛАДКА: get_group_items добавлен f-86_canadair_german с order=0
         ОТЛАДКА: get_group_items добавлен f-86_cl_13b_mk6 с order=1
-      ОТЛАДКА: Премиум техники в колонке: 0/35 = 0.00, порог: 0.2
+      ОТЛАДКА: Премиум техники в колонке: 0/36 = 0.00, порог: 0.2
     Столбец 0 определен как ОБЫЧНЫЙ
+      ОТЛАДКА: Техника fokker_d7, predecessor='', rankPosXY=None, premium=False
+      ОТЛАДКА: Добавлена техника fokker_d7 с предшественником '', статус: standard
       ОТЛАДКА: Техника bf-109b_2, predecessor='', rankPosXY=None, premium=False
       ОТЛАДКА: Добавлена техника bf-109b_2 с предшественником '', статус: standard
       ОТЛАДКА: Техника bf-109c_1, predecessor='bf-109b_2', rankPosXY=None, premium=False
@@ -4414,7 +4420,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Добавлена техника ef_2000_block_10 с предшественником 'f-4f_kws_lv', статус: standard
       ОТЛАДКА: Техника ef_2000_aesa, predecessor='ef_2000_block_10', rankPosXY=None, premium=False
       ОТЛАДКА: Добавлена техника ef_2000_aesa с предшественником 'ef_2000_block_10', статус: standard
-    Столбец 0: обработано 35 элементов
+    Столбец 0: обработано 36 элементов
         ОТЛАДКА: get_group_items добавлен he51a1 с order=0
         ОТЛАДКА: get_group_items добавлен he51b1 с order=1
         ОТЛАДКА: get_group_items добавлен he51c1 с order=2
@@ -4892,7 +4898,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
         ОТЛАДКА: get_group_items добавлен sm_79_iar с order=4
         ОТЛАДКА: get_group_items добавлен sm_79_1937 с order=5
         ОТЛАДКА: get_group_items добавлен sm_79_1942 с order=6
-      ОТЛАДКА: Премиум техники в колонке: 31/36 = 0.86, порог: 0.2
+      ОТЛАДКА: Премиум техники в колонке: 31/35 = 0.89, порог: 0.2
     Столбец 6 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
       ОТЛАДКА: Техника he51b_2w, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника he51b_2w с предшественником '', статус: premium
@@ -4902,8 +4908,6 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Добавлена техника bf-109c_1_promo с предшественником '', статус: premium
       ОТЛАДКА: Техника fw-189a-1, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника fw-189a-1 с предшественником '', статус: premium
-      ОТЛАДКА: Техника fokker_d7, predecessor='', rankPosXY=None, premium=True
-      ОТЛАДКА: Добавлена техника fokker_d7 с предшественником '', статус: premium
       ОТЛАДКА: Техника zeppelin, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника zeppelin с предшественником '', статус: premium
       ОТЛАДКА: Техника fw_189c_0, predecessor='', rankPosXY=None, premium=True
@@ -4966,7 +4970,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Добавлена техника f-4f с предшественником '', статус: premium
       ОТЛАДКА: Техника mig_23mf_germany, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника mig_23mf_germany с предшественником '', статус: premium
-    Столбец 6: обработано 36 элементов
+    Столбец 6: обработано 35 элементов
   Обработка типа: Большой флот, столбцов: 4
         ОТЛАДКА: get_group_items добавлен germ_cruiser_leipzig с order=0
         ОТЛАДКА: get_group_items добавлен germ_cruiser_nurnberg с order=1
@@ -7764,10 +7768,8 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Техника cf_188a_canada, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника cf_188a_canada с предшественником '', статус: premium
     Столбец 5: обработано 29 элементов
-      ОТЛАДКА: Премиум техники в колонке: 23/24 = 0.96, порог: 0.2
+      ОТЛАДКА: Премиум техники в колонке: 23/23 = 1.00, порог: 0.2
     Столбец 6 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
-      ОТЛАДКА: Техника spad_13, predecessor='', rankPosXY=None, premium=True
-      ОТЛАДКА: Добавлена техника spad_13 с предшественником '', статус: premium
       ОТЛАДКА: Техника swordfish_mk2, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника swordfish_mk2 с предшественником '', статус: premium
       ОТЛАДКА: Техника pby-5a_raf, predecessor='', rankPosXY=None, premium=True
@@ -7814,7 +7816,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Добавлена техника jaguar_is с предшественником '', статус: premium
       ОТЛАДКА: Техника harrier_t10, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника harrier_t10 с предшественником '', статус: premium
-    Столбец 6: обработано 24 элементов
+    Столбец 6: обработано 23 элементов
   Обработка типа: Большой флот, столбцов: 5
         ОТЛАДКА: get_group_items добавлен uk_destroyer_battle_2series с order=0
         ОТЛАДКА: get_group_items добавлен uk_destroyer_battle_tobruk с order=1
@@ -8063,7 +8065,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Техника uk_frigate_river, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника uk_frigate_river с предшественником '', статус: premium
     Столбец 3: обработано 3 элементов
-Обработано 476 элементов для britain
+Обработано 475 элементов для britain
 Обработка страны: japan
   Обработка типа: Наземная техника, столбцов: 7
         ОТЛАДКА: get_group_items добавлен jp_type_60_sprg с order=0
@@ -11061,8 +11063,10 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
         ОТЛАДКА: get_group_items добавлен h-75a-4_france с order=1
         ОТЛАДКА: get_group_items добавлен potez_630 с order=0
         ОТЛАДКА: get_group_items добавлен potez_631 с order=1
-      ОТЛАДКА: Премиум техники в колонке: 0/20 = 0.00, порог: 0.2
+      ОТЛАДКА: Премиум техники в колонке: 0/21 = 0.00, порог: 0.2
     Столбец 1 определен как ОБЫЧНЫЙ
+      ОТЛАДКА: Техника spad_13, predecessor='', rankPosXY=None, premium=False
+      ОТЛАДКА: Добавлена техника spad_13 с предшественником '', статус: standard
         ОТЛАДКА: get_group_items добавлен d_500 с order=0
         ОТЛАДКА: get_group_items добавлен d_501 с order=1
         ОТЛАДКА: Группа d_500_group, predecessor='', rankPosXY=None, premium=False
@@ -11112,7 +11116,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Добавлена техника mirage_4000 с предшественником 'f-8e_fn', статус: standard
       ОТЛАДКА: Техника rafale_m_f3r, predecessor='mirage_4000', rankPosXY=None, premium=False
       ОТЛАДКА: Добавлена техника rafale_m_f3r с предшественником 'mirage_4000', статус: standard
-    Столбец 1: обработано 20 элементов
+    Столбец 1: обработано 21 элементов
       ОТЛАДКА: Премиум техники в колонке: 0/13 = 0.00, порог: 0.2
     Столбец 2 определен как ОБЫЧНЫЙ
       ОТЛАДКА: Техника v_156_f, predecessor='', rankPosXY=None, premium=False
@@ -11455,7 +11459,7 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       ОТЛАДКА: Техника fr_trident_class_glaive_p671, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника fr_trident_class_glaive_p671 с предшественником '', статус: premium
     Столбец 3: обработано 1 элементов
-Обработано 326 элементов для france
+Обработано 327 элементов для france
 Обработка страны: sweden
   Обработка типа: Наземная техника, столбцов: 7
         ОТЛАДКА: get_group_items добавлен sw_cv_9030_fin с order=0
@@ -13605,6 +13609,9 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
         Отдельный элемент: us_flagstaff_pgh1
       us_higgins_78ft_pt658: [1, 0] (элемент)
       us_flagstaff_pgh1: [1, 1] (элемент)
+    Ранг 4: 1 элементов, начинаем с row_index=0
+        Отдельный элемент: us_pce_842_class
+      us_pce_842_class: [1, 0] (элемент)
   Обработка столбца: germany/Наземная техника/col_0/premium_False
     Ранг 1: 6 элементов, начинаем с row_index=0
         Отдельный элемент: germ_garford_putilov
@@ -14021,11 +14028,13 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       germ_leopard_2a4_pzbtl_123: [1, 2] (элемент)
       germ_schutzenpanzer_puma_vjtf_mod: [1, 3] (элемент)
   Обработка столбца: germany/Авиация/col_0/premium_False
-    Ранг 1: 2 элементов, начинаем с row_index=0
+    Ранг 1: 3 элементов, начинаем с row_index=0
+        Отдельный элемент: fokker_d7
         Отдельный элемент: bf-109b_2
         Отдельный элемент: bf-109c_1
-      bf-109b_2: [0, 0] (элемент)
-      bf-109c_1: [0, 1] (элемент)
+      fokker_d7: [0, 0] (элемент)
+      bf-109b_2: [0, 1] (элемент)
+      bf-109c_1: [0, 2] (элемент)
     Ранг 2: 7 элементов, начинаем с row_index=0
         Отдельный элемент: bf-109e-1
         Логическая группа: bf-109e_group + 2 элементов
@@ -14381,19 +14390,17 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       tornado_ids_de_mfg: [0, 0] (элемент)
       fa_18c_switzerland: [0, 1] (элемент)
   Обработка столбца: germany/Авиация/col_6/premium_True
-    Ранг 1: 6 элементов, начинаем с row_index=0
+    Ранг 1: 5 элементов, начинаем с row_index=0
         Отдельный элемент: he51b_2w
         Отдельный элемент: arado-196a-3
         Отдельный элемент: bf-109c_1_promo
         Отдельный элемент: fw-189a-1
-        Отдельный элемент: fokker_d7
         Отдельный элемент: zeppelin
       he51b_2w: [1, 0] (элемент)
       arado-196a-3: [1, 1] (элемент)
       bf-109c_1_promo: [1, 2] (элемент)
       fw-189a-1: [1, 3] (элемент)
-      fokker_d7: [1, 4] (элемент)
-      zeppelin: [1, 5] (элемент)
+      zeppelin: [1, 4] (элемент)
     Ранг 2: 14 элементов, начинаем с row_index=0
         Отдельный элемент: fw_189c_0
         Отдельный элемент: wellington_mk1c_luftwaffe
@@ -16498,13 +16505,11 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
       mig-21_bison: [0, 0] (элемент)
       cf_188a_canada: [0, 1] (элемент)
   Обработка столбца: britain/Авиация/col_6/premium_True
-    Ранг 1: 3 элементов, начинаем с row_index=0
-        Отдельный элемент: spad_13
+    Ранг 1: 2 элементов, начинаем с row_index=0
         Отдельный элемент: swordfish_mk2
         Отдельный элемент: pby-5a_raf
-      spad_13: [1, 0] (элемент)
-      swordfish_mk2: [1, 1] (элемент)
-      pby-5a_raf: [1, 2] (элемент)
+      swordfish_mk2: [1, 0] (элемент)
+      pby-5a_raf: [1, 1] (элемент)
     Ранг 2: 8 элементов, начинаем с row_index=0
         Отдельный элемент: intruder_mk_1
         Отдельный элемент: beaufighter_mk1_40mm
@@ -19148,15 +19153,17 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
         Отдельный элемент: rafale_c_f3
       rafale_c_f3: [0, 0] (элемент)
   Обработка столбца: france/Авиация/col_1/premium_False
-    Ранг 1: 6 элементов, начинаем с row_index=0
+    Ранг 1: 7 элементов, начинаем с row_index=0
+        Отдельный элемент: spad_13
         Логическая группа: d_500_group + 2 элементов
         Логическая группа: h-75_france_group + 2 элементов
-      d_500_group: [1, 0] (группа)
-      d_500: [1, 0] (элемент)
-      d_501: [1, 0] (элемент)
-      h-75_france_group: [1, 1] (группа)
-      h-75a-1_france: [1, 1] (элемент)
-      h-75a-4_france: [1, 1] (элемент)
+      spad_13: [1, 0] (элемент)
+      d_500_group: [1, 1] (группа)
+      d_500: [1, 1] (элемент)
+      d_501: [1, 1] (элемент)
+      h-75_france_group: [1, 2] (группа)
+      h-75a-1_france: [1, 2] (элемент)
+      h-75a-4_france: [1, 2] (элемент)
     Ранг 2: 4 элементов, начинаем с row_index=0
         Логическая группа: potez_group + 2 элементов
         Отдельный элемент: f6f-5_france
@@ -20276,12 +20283,12 @@ Slave-юниты: {'uk_sky_sabre_launcher', 'germ_iris_slm_launcher', 'ussr_buk_
         Отдельный элемент: mig_21_2000_iaf
       kfir_c2: [1, 0] (элемент)
       mig_21_2000_iaf: [1, 1] (элемент)
-Координаты назначены для 3685 элементов
+Координаты назначены для 3686 элементов
   normalize_folder_predecessors: ah_64e_netherlands -> tiger_group (было tiger_had_france, элемент внутри folder)
-Данные (3685 записей) сохранены в shop.csv
+Данные (3686 записей) сохранены в shop.csv
 Все ID приведены к нижнему регистру для совместимости
-Статистика: Стандартной техники: 2684, Премиумной: 1001
+Статистика: Стандартной техники: 2686, Премиумной: 1000
 Обработано master-slave пар: 10
 Slave-юниты пропущены: 10
 Поля image (410 записей) сохранены в shop_images_fields.csv
-Парсинг завершен успешно! Обработано 3685 элементов.
+Парсинг завершен успешно! Обработано 3686 элементов.
