@@ -654,7 +654,7 @@ germ_boxer_swatrinf,2900,1,3,3
 germ_cruiser_admiral_graf_spee,1800,1,2,3
 germ_cruiser_admiral_hipper,1700,1,3,3
 germ_cruiser_elbing,1200,1,2,3
-germ_cruiser_emden_1944,1300,1,3,3
+germ_cruiser_emden_1944,1300,1,3,4
 germ_cruiser_koln,1500,1,3,3
 germ_cruiser_leipzig,1500,1,3,3
 germ_cruiser_nurnberg,1700,1,3,3
@@ -808,6 +808,7 @@ germ_stug_iii_ausf_f,750,1,2,3
 germ_stug_iii_ausf_g,980,1,2,3
 germ_stuh_iii_ausf_g,640,1,2,2
 germ_sturmpanzer_ii,190,1,2,2
+germ_sub_type_21,1300,1,1,1
 germ_th_400,2700,1,3,3
 germ_th_800_bismark,2700,1,3,2
 germ_thyssen_henschel_tam,2400,1,3,2
@@ -2124,7 +2125,7 @@ us_destroyer_clemson_barker,190,1,2,3
 us_destroyer_clemson_litchfield,190,1,2,3
 us_destroyer_clemson_welborn_c_wood,0,1,2,3
 us_destroyer_farragut_1942,410,1,3,3
-us_destroyer_fletcher,750,1,3,3
+us_destroyer_fletcher,750,1,3,4
 us_destroyer_forrestsherman_class,1500,1,3,3
 us_destroyer_gearing,1100,1,3,3
 us_destroyer_gridley,530,1,3,3
@@ -2246,6 +2247,7 @@ us_sc_497,860,1,3,2
 us_skink_aa,1400,1,2,2
 us_sl_amraam_fcs,3200,1,2,1
 us_stingray,2600,1,2,3
+us_sub_tang,1300,1,1,1
 us_t1e1,1200,1,2,2
 us_t1e1_90,1300,1,2,2
 us_t25,1500,1,2,2

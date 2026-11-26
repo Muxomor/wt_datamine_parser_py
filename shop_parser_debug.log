@@ -1,4 +1,4 @@
-Данные wpcost для колонок загружены: 1013 premium, 2390 standard, 71 неоднозначных (fallback на shop флаги)
+Данные wpcost для колонок загружены: 1012 premium, 2392 standard, 71 неоднозначных (fallback на shop флаги)
 Запуск парсера shop.blkx...
 Порог для определения премиумных колонок: 20.0%
 Обработка slave-юнитов: отключена
@@ -2243,7 +2243,7 @@
         ОТЛАДКА: get_group_items добавлен f_16d_block_40_barak_2 с order=0
         ОТЛАДКА: get_group_items добавлен f_16i_sufa с order=1
 Найдено master-slave пар: 10
-Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_samp_t_launcher', 'us_nasams_launcher', 'jp_type_03_chusam_launcher', 'uk_sky_sabre_launcher', 'fr_samp_t_launcher', 'us_sl_amraam_launcher', 'sw_nasams_launcher', 'germ_iris_slm_launcher'}
+Slave-юниты: {'us_sl_amraam_launcher', 'ussr_buk_m3_launcher', 'jp_type_81_tansam_launcher', 'fr_samp_t_launcher', 'it_samp_t_launcher', 'sw_nasams_launcher', 'germ_iris_slm_launcher', 'us_nasams_launcher', 'jp_type_03_chusam_launcher', 'uk_sky_sabre_launcher'}
   us_sl_amraam_fcs -> us_sl_amraam_launcher
   us_nasams_fcs -> us_nasams_launcher
   germ_iris_slm_fcs -> germ_iris_slm_launcher
@@ -3427,7 +3427,7 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Техника fa_18d_late, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника fa_18d_late с предшественником '', статус: premium
     Столбец 6: обработано 36 элементов
-  Обработка типа: Большой флот, столбцов: 5
+  Обработка типа: Большой флот, столбцов: 6
       ОТЛАДКА: Премиум техники в колонке: 0/14 = 0.00, порог: 0.2
     Столбец 0 определен как ОБЫЧНЫЙ
       ОТЛАДКА: Техника us_destroyer_clemson_litchfield, predecessor='', rankPosXY=None, premium=False
@@ -3531,8 +3531,13 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Техника us_battlecruiser_alaska_class, predecessor='us_cruiser_oregon_class', rankPosXY=None, premium=False
       ОТЛАДКА: Добавлена техника us_battlecruiser_alaska_class с предшественником 'us_cruiser_oregon_class', статус: standard
     Столбец 2: обработано 11 элементов
+      ОТЛАДКА: Премиум техники в колонке: 0/1 = 0.00, порог: 0.2
+    Столбец 3 определен как ОБЫЧНЫЙ
+      ОТЛАДКА: Техника us_sub_tang, predecessor='', rankPosXY=None, premium=False
+      ОТЛАДКА: Добавлена техника us_sub_tang с предшественником '', статус: standard
+    Столбец 3: обработано 1 элементов
       ОТЛАДКА: Премиум техники в колонке: 12/12 = 1.00, порог: 0.2
-    Столбец 3 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
+    Столбец 4 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
       ОТЛАДКА: Техника us_destroyer_clemson_welborn_c_wood, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_destroyer_clemson_welborn_c_wood с предшественником '', статус: premium
       ОТЛАДКА: Техника us_destroyer_bagley_class_helm, predecessor='', rankPosXY=None, premium=True
@@ -3557,9 +3562,9 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Добавлена техника us_battleship_mississippi с предшественником '', статус: premium
       ОТЛАДКА: Техника us_battleship_colorado_class_maryland, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_battleship_colorado_class_maryland с предшественником '', статус: premium
-    Столбец 3: обработано 12 элементов
+    Столбец 4: обработано 12 элементов
       ОТЛАДКА: Премиум техники в колонке: 6/6 = 1.00, порог: 0.2
-    Столбец 4 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
+    Столбец 5 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
       ОТЛАДКА: Техника us_destroyer_somers_davis, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_destroyer_somers_davis с предшественником '', статус: premium
       ОТЛАДКА: Техника us_destroyer_porter_1944, predecessor='', rankPosXY=None, premium=True
@@ -3572,7 +3577,7 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Добавлена техника us_cruiser_des_moines_class с предшественником '', статус: premium
       ОТЛАДКА: Техника us_battleship_oklahoma, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_battleship_oklahoma с предшественником '', статус: premium
-    Столбец 4: обработано 6 элементов
+    Столбец 5: обработано 6 элементов
   Обработка типа: Малый флот, столбцов: 5
       ОТЛАДКА: Премиум техники в колонке: 0/11 = 0.00, порог: 0.2
     Столбец 0 определен как ОБЫЧНЫЙ
@@ -3661,7 +3666,7 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Техника us_pce_842_class, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника us_pce_842_class с предшественником '', статус: premium
     Столбец 4: обработано 5 элементов
-Обработано 522 элементов для usa
+Обработано 523 элементов для usa
 Обработка страны: germany
   Обработка типа: Наземная техника, столбцов: 7
         ОТЛАДКА: get_group_items добавлен germ_pzkpfw_38t_ausf_F с order=0
@@ -4971,7 +4976,7 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Техника mig_23mf_germany, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника mig_23mf_germany с предшественником '', статус: premium
     Столбец 6: обработано 35 элементов
-  Обработка типа: Большой флот, столбцов: 4
+  Обработка типа: Большой флот, столбцов: 5
         ОТЛАДКА: get_group_items добавлен germ_cruiser_leipzig с order=0
         ОТЛАДКА: get_group_items добавлен germ_cruiser_nurnberg с order=1
         ОТЛАДКА: get_group_items добавлен germ_battleship_westfalen с order=0
@@ -5056,8 +5061,13 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Техника germ_battleship_scharnhorst, predecessor='germ_battlecruiser_ersatz_yorck', rankPosXY=None, premium=False
       ОТЛАДКА: Добавлена техника germ_battleship_scharnhorst с предшественником 'germ_battlecruiser_ersatz_yorck', статус: standard
     Столбец 1: обработано 13 элементов
+      ОТЛАДКА: Премиум техники в колонке: 0/1 = 0.00, порог: 0.2
+    Столбец 2 определен как ОБЫЧНЫЙ
+      ОТЛАДКА: Техника germ_sub_type_21, predecessor='', rankPosXY=None, premium=False
+      ОТЛАДКА: Добавлена техника germ_sub_type_21 с предшественником '', статус: standard
+    Столбец 2: обработано 1 элементов
       ОТЛАДКА: Премиум техники в колонке: 11/11 = 1.00, порог: 0.2
-    Столбец 2 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
+    Столбец 3 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
       ОТЛАДКА: Техника germ_destroyer_class1924_iltis, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника germ_destroyer_class1924_iltis с предшественником '', статус: premium
       ОТЛАДКА: Техника germ_destroyer_class1924_jaguar1941, predecessor='', rankPosXY=None, premium=True
@@ -5080,11 +5090,9 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Добавлена техника germ_battleship_gneisenau_380mm с предшественником '', статус: premium
       ОТЛАДКА: Техника germ_battleship_baden, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника germ_battleship_baden с предшественником '', статус: premium
-    Столбец 2: обработано 11 элементов
-      ОТЛАДКА: Премиум техники в колонке: 5/5 = 1.00, порог: 0.2
-    Столбец 3 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
-      ОТЛАДКА: Техника germ_sub_type_7, predecessor='', rankPosXY=None, premium=True
-      ОТЛАДКА: Добавлена техника germ_sub_type_7 с предшественником '', статус: premium
+    Столбец 3: обработано 11 элементов
+      ОТЛАДКА: Премиум техники в колонке: 4/4 = 1.00, порог: 0.2
+    Столбец 4 определен как ПРЕМИУМНЫЙ (порог: 20.0%)
       ОТЛАДКА: Техника germ_destroyer_class1939_t31, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника germ_destroyer_class1939_t31 с предшественником '', статус: premium
       ОТЛАДКА: Техника germ_destroyer_class1936a_z25, predecessor='', rankPosXY=None, premium=True
@@ -5093,7 +5101,7 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
       ОТЛАДКА: Добавлена техника germ_cruiser_admiral_scheer с предшественником '', статус: premium
       ОТЛАДКА: Техника germ_battlecruiser_mackensen_class, predecessor='', rankPosXY=None, premium=True
       ОТЛАДКА: Добавлена техника germ_battlecruiser_mackensen_class с предшественником '', статус: premium
-    Столбец 3: обработано 5 элементов
+    Столбец 4: обработано 4 элементов
   Обработка типа: Малый флот, столбцов: 5
       ОТЛАДКА: Премиум техники в колонке: 0/11 = 0.00, порог: 0.2
     Столбец 0 определен как ОБЫЧНЫЙ
@@ -13468,7 +13476,11 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
     Ранг 6: 1 элементов, начинаем с row_index=0
         Отдельный элемент: us_battlecruiser_alaska_class
       us_battlecruiser_alaska_class: [2, 0] (элемент)
-  Обработка столбца: usa/Большой флот/col_3/premium_True
+  Обработка столбца: usa/Большой флот/col_3/premium_False
+    Ранг 3: 1 элементов, начинаем с row_index=0
+        Отдельный элемент: us_sub_tang
+      us_sub_tang: [3, 0] (элемент)
+  Обработка столбца: usa/Большой флот/col_4/premium_True
     Ранг 1: 1 элементов, начинаем с row_index=0
         Отдельный элемент: us_destroyer_clemson_welborn_c_wood
       us_destroyer_clemson_welborn_c_wood: [0, 0] (элемент)
@@ -13499,7 +13511,7 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
         Отдельный элемент: us_battleship_colorado_class_maryland
       us_battleship_mississippi: [0, 0] (элемент)
       us_battleship_colorado_class_maryland: [0, 1] (элемент)
-  Обработка столбца: usa/Большой флот/col_4/premium_True
+  Обработка столбца: usa/Большой флот/col_5/premium_True
     Ранг 3: 3 элементов, начинаем с row_index=0
         Отдельный элемент: us_destroyer_somers_davis
         Отдельный элемент: us_destroyer_porter_1944
@@ -14539,7 +14551,11 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
         Отдельный элемент: germ_battleship_scharnhorst
       germ_battlecruiser_ersatz_yorck: [1, 0] (элемент)
       germ_battleship_scharnhorst: [1, 1] (элемент)
-  Обработка столбца: germany/Большой флот/col_2/premium_True
+  Обработка столбца: germany/Большой флот/col_2/premium_False
+    Ранг 3: 1 элементов, начинаем с row_index=0
+        Отдельный элемент: germ_sub_type_21
+      germ_sub_type_21: [2, 0] (элемент)
+  Обработка столбца: germany/Большой флот/col_3/premium_True
     Ранг 1: 1 элементов, начинаем с row_index=0
         Отдельный элемент: germ_destroyer_class1924_iltis
       germ_destroyer_class1924_iltis: [0, 0] (элемент)
@@ -14568,10 +14584,7 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
         Отдельный элемент: germ_battleship_baden
       germ_battleship_gneisenau_380mm: [0, 0] (элемент)
       germ_battleship_baden: [0, 1] (элемент)
-  Обработка столбца: germany/Большой флот/col_3/premium_True
-    Ранг 2: 1 элементов, начинаем с row_index=0
-        Отдельный элемент: germ_sub_type_7
-      germ_sub_type_7: [1, 0] (элемент)
+  Обработка столбца: germany/Большой флот/col_4/premium_True
     Ранг 3: 2 элементов, начинаем с row_index=0
         Отдельный элемент: germ_destroyer_class1939_t31
         Отдельный элемент: germ_destroyer_class1936a_z25
@@ -20283,12 +20296,12 @@ Slave-юниты: {'jp_type_81_tansam_launcher', 'ussr_buk_m3_launcher', 'it_sam
         Отдельный элемент: mig_21_2000_iaf
       kfir_c2: [1, 0] (элемент)
       mig_21_2000_iaf: [1, 1] (элемент)
-Координаты назначены для 3686 элементов
+Координаты назначены для 3687 элементов
   normalize_folder_predecessors: ah_64e_netherlands -> tiger_group (было tiger_had_france, элемент внутри folder)
-Данные (3686 записей) сохранены в shop.csv
+Данные (3687 записей) сохранены в shop.csv
 Все ID приведены к нижнему регистру для совместимости
-Статистика: Стандартной техники: 2686, Премиумной: 1000
+Статистика: Стандартной техники: 2688, Премиумной: 999
 Обработано master-slave пар: 10
 Slave-юниты пропущены: 10
 Поля image (410 записей) сохранены в shop_images_fields.csv
-Парсинг завершен успешно! Обработано 3686 элементов.
+Парсинг завершен успешно! Обработано 3687 элементов.

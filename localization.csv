@@ -467,6 +467,7 @@ us_cruiser_new_orleans_class,USS New Orleans,USS New Orleans
 us_cruiser_baltimore_class_pittsburgh,USS Pittsburgh,USS Pittsburgh
 us_cruiser_oregon_class,USS Oregon City,USS Oregon City
 us_battlecruiser_alaska_class,USS Alaska,USS Alaska
+us_sub_tang,Тип Tang,Type Tang
 us_destroyer_clemson_welborn_c_wood,USS Welborn C. Wood,USS Welborn C. Wood
 us_destroyer_bagley_class_helm,USS Helm,USS Helm
 us_destroyer_mitscher_wilkinson,USS Wilkinson,USS Wilkinson
@@ -1006,6 +1007,7 @@ germ_battlecruiser_von_der_tann,SMS Von der Tann,SMS Von der Tann
 germ_battlecruiser_derfflinger,SMS Derfflinger,SMS Derfflinger
 germ_battlecruiser_ersatz_yorck,Ersatz Yorck,Ersatz Yorck
 germ_battleship_scharnhorst,Scharnhorst,Scharnhorst
+germ_sub_type_21,Тип XXI,Type XXI
 germ_destroyer_class1924_iltis,Luchs,Luchs
 germ_destroyer_class1924_jaguar1941,Jaguar,Jaguar
 germ_destroyer_fletcher_zerstorer4,Z4 Zerstörer,Z4 Zerstörer
@@ -1017,7 +1019,6 @@ germ_battleship_nassau,SMS Nassau,SMS Nassau
 germ_battleship_ostfriesland,SMS Ostfriesland,SMS Ostfriesland
 germ_battleship_gneisenau_380mm,Gneisenau,Gneisenau
 germ_battleship_baden,SMS Baden,SMS Baden
-germ_sub_type_7,Тип VII,Type VII
 germ_destroyer_class1939_t31,T31,T31
 germ_destroyer_class1936a_z25,Z25,Z25
 germ_cruiser_admiral_scheer,Admiral Scheer,Admiral Scheer

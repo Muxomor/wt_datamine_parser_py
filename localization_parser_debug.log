@@ -30307,6 +30307,22 @@
     сохранено/обновлено: germ_sub_type_7_1 -> RU: Тип VII, EN: Type VII (источник: germ_sub_type_7_1)
     числовой суффикс: germ_sub_type_7_2 -> ключ: germ_sub_type_7_2 (приоритет: 10)
     сохранено/обновлено: germ_sub_type_7_2 -> RU: Подводная лодка, EN: Submarine (источник: germ_sub_type_7_2)
+    _shop запись: germ_sub_type_21_shop -> ключ: germ_sub_type_21 (приоритет: 1)
+    сохранено/обновлено: germ_sub_type_21 -> RU: Тип XXI, EN: Type XXI (источник: germ_sub_type_21_shop)
+    числовой суффикс: germ_sub_type_21_0 -> ключ: germ_sub_type_21_0 (приоритет: 10)
+    сохранено/обновлено: germ_sub_type_21_0 -> RU: Тип XXI, EN: Type XXI (источник: germ_sub_type_21_0)
+    числовой суффикс: germ_sub_type_21_1 -> ключ: germ_sub_type_21_1 (приоритет: 10)
+    сохранено/обновлено: germ_sub_type_21_1 -> RU: Тип XXI, EN: Type XXI (источник: germ_sub_type_21_1)
+    числовой суффикс: germ_sub_type_21_2 -> ключ: germ_sub_type_21_2 (приоритет: 10)
+    сохранено/обновлено: germ_sub_type_21_2 -> RU: Подводная лодка, EN: Submarine (источник: germ_sub_type_21_2)
+    _shop запись: us_sub_tang_shop -> ключ: us_sub_tang (приоритет: 1)
+    сохранено/обновлено: us_sub_tang -> RU: Тип Tang, EN: Type Tang (источник: us_sub_tang_shop)
+    числовой суффикс: us_sub_tang_0 -> ключ: us_sub_tang_0 (приоритет: 10)
+    сохранено/обновлено: us_sub_tang_0 -> RU: Тип Tang, EN: Type Tang (источник: us_sub_tang_0)
+    числовой суффикс: us_sub_tang_1 -> ключ: us_sub_tang_1 (приоритет: 10)
+    сохранено/обновлено: us_sub_tang_1 -> RU: Тип Tang, EN: Type Tang (источник: us_sub_tang_1)
+    числовой суффикс: us_sub_tang_2 -> ключ: us_sub_tang_2 (приоритет: 10)
+    сохранено/обновлено: us_sub_tang_2 -> RU: Подводная лодка, EN: Submarine (источник: us_sub_tang_2)
     _shop запись: us_destroyer_fletcher_sub_event_shop -> ключ: us_destroyer_fletcher_sub_event (приоритет: 1)
     сохранено/обновлено: us_destroyer_fletcher_sub_event -> RU: USS Fletcher, EN: USS Fletcher (источник: us_destroyer_fletcher_sub_event_shop)
     числовой суффикс: us_destroyer_fletcher_sub_event_0 -> ключ: us_destroyer_fletcher_sub_event_0 (приоритет: 10)
@@ -32199,10 +32215,10 @@
     сохранено/обновлено: uk_arjun_mk1_1 -> RU: Arjun Mk 1, EN: Arjun Mk 1 (источник: uk_arjun_mk1_1)
     числовой суффикс: uk_arjun_mk1_2 -> ключ: uk_arjun_mk1_2 (приоритет: 10)
     сохранено/обновлено: uk_arjun_mk1_2 -> RU: ОБТ, EN: MBT (источник: uk_arjun_mk1_2)
-Обработано строк: 16137
-Найдено записей для локализации: 16090
-Всего ключей в словаре: 16090
-Загружено 3686 ID из shop.csv
+Обработано строк: 16145
+Найдено записей для локализации: 16098
+Всего ключей в словаре: 16098
+Загружено 3687 ID из shop.csv
 Создание маппинга локализации...
     Поиск локализации для: us_m2a4
     Прямой поиск: us_m2a4 -> RU: M2A4, EN: M2A4
@@ -33608,6 +33624,9 @@
     Поиск локализации для: us_battlecruiser_alaska_class
     Прямой поиск: us_battlecruiser_alaska_class -> RU: USS Alaska, EN: USS Alaska
   Найдено: us_battlecruiser_alaska_class -> RU: USS Alaska, EN: USS Alaska
+    Поиск локализации для: us_sub_tang
+    Прямой поиск: us_sub_tang -> RU: Тип Tang, EN: Type Tang
+  Найдено: us_sub_tang -> RU: Тип Tang, EN: Type Tang
     Поиск локализации для: us_destroyer_clemson_welborn_c_wood
     Прямой поиск: us_destroyer_clemson_welborn_c_wood -> RU: USS Welborn C. Wood, EN: USS Welborn C. Wood
   Найдено: us_destroyer_clemson_welborn_c_wood -> RU: USS Welborn C. Wood, EN: USS Welborn C. Wood
@@ -35225,6 +35244,9 @@
     Поиск локализации для: germ_battleship_scharnhorst
     Прямой поиск: germ_battleship_scharnhorst -> RU: Scharnhorst, EN: Scharnhorst
   Найдено: germ_battleship_scharnhorst -> RU: Scharnhorst, EN: Scharnhorst
+    Поиск локализации для: germ_sub_type_21
+    Прямой поиск: germ_sub_type_21 -> RU: Тип XXI, EN: Type XXI
+  Найдено: germ_sub_type_21 -> RU: Тип XXI, EN: Type XXI
     Поиск локализации для: germ_destroyer_class1924_iltis
     Прямой поиск: germ_destroyer_class1924_iltis -> RU: Luchs, EN: Luchs
   Найдено: germ_destroyer_class1924_iltis -> RU: Luchs, EN: Luchs
@@ -35258,9 +35280,6 @@
     Поиск локализации для: germ_battleship_baden
     Прямой поиск: germ_battleship_baden -> RU: SMS Baden, EN: SMS Baden
   Найдено: germ_battleship_baden -> RU: SMS Baden, EN: SMS Baden
-    Поиск локализации для: germ_sub_type_7
-    Прямой поиск: germ_sub_type_7 -> RU: Тип VII, EN: Type VII
-  Найдено: germ_sub_type_7 -> RU: Тип VII, EN: Type VII
     Поиск локализации для: germ_destroyer_class1939_t31
     Прямой поиск: germ_destroyer_class1939_t31 -> RU: T31, EN: T31
   Найдено: germ_destroyer_class1939_t31 -> RU: T31, EN: T31
@@ -43263,12 +43282,12 @@
     Прямой поиск: mig_21_2000_iaf -> RU: MiG-21 2000, EN: MiG-21 2000
   Найдено: mig_21_2000_iaf -> RU: MiG-21 2000, EN: MiG-21 2000
 Статистика локализации:
-  Найдено локализаций: 3686
+  Найдено локализаций: 3687
   Использован fallback: 0
-  Всего обработано: 3686
-Данные локализации (3686 записей) сохранены в localization.csv
+  Всего обработано: 3687
+Данные локализации (3687 записей) сохранены в localization.csv
 Статистика сохранения:
-  Русских локализаций: 3686
-  Английских локализаций: 3686
-  Всего записей: 3686
+  Русских локализаций: 3687
+  Английских локализаций: 3687
+  Всего записей: 3687
 Парсинг локализации завершен успешно! Создан файл localization.csv

@@ -414,6 +414,7 @@ us_cruiser_new_orleans_class,230000,73000,6
 us_cruiser_baltimore_class_pittsburgh,340000,110000,6.3
 us_cruiser_oregon_class,440000,145000,6.3
 us_battlecruiser_alaska_class,660000,220000,7.3
+us_sub_tang,0,,4.7
 us_destroyer_clemson_welborn_c_wood,0,,3.3
 us_destroyer_bagley_class_helm,0,,4
 us_destroyer_mitscher_wilkinson,0,,4.7
@@ -467,7 +468,7 @@ us_huckins_78ft_pt262,0,,2.3
 us_elco_80ft_pt109_boat,0,,1.7
 us_higgins_78ft_pt658,0,,2.7
 us_flagstaff_pgh1,0,,2.3
-us_pce_842_class,0,,4
+us_pce_842_class,0,,3
 germ_garford_putilov,0,,1.0
 germ_pzkpfw_35t,0,,1.0
 germ_pzkpfw_38t_ausf_a,700,2900,1.3
@@ -882,6 +883,7 @@ germ_battlecruiser_von_der_tann,280000,90000,6
 germ_battlecruiser_derfflinger,440000,145000,6.7
 germ_battlecruiser_ersatz_yorck,660000,220000,7
 germ_battleship_scharnhorst,1050000,350000,7.3
+germ_sub_type_21,0,,4.7
 germ_destroyer_class1924_iltis,0,,3.7
 germ_destroyer_class1924_jaguar1941,0,,3.7
 germ_destroyer_fletcher_zerstorer4,0,,4.7
@@ -893,7 +895,6 @@ germ_battleship_nassau,0,,6
 germ_battleship_ostfriesland,0,,6.7
 germ_battleship_gneisenau_380mm,0,,7.7
 germ_battleship_baden,0,,7
-germ_sub_type_7,0,,3.7
 germ_destroyer_class1939_t31,0,,4
 germ_destroyer_class1936a_z25,0,,4.3
 germ_cruiser_admiral_scheer,0,,5.7
@@ -1240,7 +1241,7 @@ il-10,185000,54000,5
 il-10_1946,200000,31000,5
 il_28,300000,105000,8
 il_28sh,340000,61000,8
-yak_130_early,480000,170000,9
+yak_130_early,480000,170000,10.3
 su_25,530000,190000,10.3
 su_25t,720000,260000,11.3
 su_25sm3,780000,290000,11.7

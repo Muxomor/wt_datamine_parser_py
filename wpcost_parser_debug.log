@@ -6,8 +6,8 @@
 Данные wpcost успешно загружены с попытки 2
 Запуск парсера wpcost.blkx...
 Статистика загрузки из shop.csv:
-  Всего строк в CSV: 3686
-  Премиумных юнитов: 1021
+  Всего строк в CSV: 3687
+  Премиумных юнитов: 1022
   Обычных юнитов: 2665
 Используем предзагруженные данные wpcost.blkx
 Начинаем обработку данных wpcost...
@@ -121,10 +121,10 @@
 Нормализован ID: 'cn_m48a1_patton_III' -> 'cn_m48a1_patton_iii'
 Нормализован ID: 'cn_type_63_I' -> 'cn_type_63_i'
 Нормализация ID в wpcost:
-  Исходных ID: 3473
-  Нормализованных ID: 3473
+  Исходных ID: 3474
+  Нормализованных ID: 3474
   Конфликтов: 0
-В wpcost найдено 3473 юнитов после нормализации
+В wpcost найдено 3474 юнитов после нормализации
     reqExp отсутствует или некорректно для us_m2a4, установлено None
     БР расчет: economicRank некорректен (0), используем fallback 1.0
   Обработан us_m2a4: silver=0, exp=None, br=1.0
@@ -1300,6 +1300,10 @@
   Обработан us_cruiser_oregon_class: silver=440000, exp=145000, br=6.3
     БР расчет: economicRank=19, addMrank=0, effectiveRank=19, raw=7.333, округлено=7.3
   Обработан us_battlecruiser_alaska_class: silver=660000, exp=220000, br=7.3
+  Обрабатываем премиумный юнит: us_sub_tang (status=standard, have_prem_flag=True)
+  Премиумный юнит us_sub_tang: silver=0, exp=None (обнулено)
+    БР расчет: economicRank=11, addMrank=0, effectiveRank=11, raw=4.667, округлено=4.7
+  Обработан us_sub_tang (премиум): silver=0, exp=None, br=4.7
   Обрабатываем премиумный юнит: us_destroyer_clemson_welborn_c_wood (status=premium, have_prem_flag=False)
   Премиумный юнит us_destroyer_clemson_welborn_c_wood: silver=0, exp=None (обнулено)
     БР расчет: economicRank=7, addMrank=0, effectiveRank=7, raw=3.333, округлено=3.3
@@ -1467,8 +1471,8 @@
   Обработан us_flagstaff_pgh1 (премиум): silver=0, exp=None, br=2.3
   Обрабатываем премиумный юнит: us_pce_842_class (status=premium, have_prem_flag=True)
   Премиумный юнит us_pce_842_class: silver=0, exp=None (обнулено)
-    БР расчет: economicRank=9, addMrank=0, effectiveRank=9, raw=4.000, округлено=4
-  Обработан us_pce_842_class (премиум): silver=0, exp=None, br=4
+    БР расчет: economicRank=6, addMrank=0, effectiveRank=6, raw=3.000, округлено=3
+  Обработан us_pce_842_class (премиум): silver=0, exp=None, br=3
   Обрабатываем премиумный юнит: germ_garford_putilov (status=standard, have_prem_flag=True)
   Премиумный юнит germ_garford_putilov: silver=0, exp=None (обнулено)
     БР расчет: economicRank некорректен (0), используем fallback 1.0
@@ -2663,6 +2667,10 @@
   Обработан germ_battlecruiser_ersatz_yorck: silver=660000, exp=220000, br=7
     БР расчет: economicRank=19, addMrank=0, effectiveRank=19, raw=7.333, округлено=7.3
   Обработан germ_battleship_scharnhorst: silver=1050000, exp=350000, br=7.3
+  Обрабатываем премиумный юнит: germ_sub_type_21 (status=standard, have_prem_flag=True)
+  Премиумный юнит germ_sub_type_21: silver=0, exp=None (обнулено)
+    БР расчет: economicRank=11, addMrank=0, effectiveRank=11, raw=4.667, округлено=4.7
+  Обработан germ_sub_type_21 (премиум): silver=0, exp=None, br=4.7
   Обрабатываем премиумный юнит: germ_destroyer_class1924_iltis (status=premium, have_prem_flag=False)
   Премиумный юнит germ_destroyer_class1924_iltis: silver=0, exp=None (обнулено)
     БР расчет: economicRank=8, addMrank=0, effectiveRank=8, raw=3.667, округлено=3.7
@@ -2707,10 +2715,6 @@
   Премиумный юнит germ_battleship_baden: silver=0, exp=None (обнулено)
     БР расчет: economicRank=18, addMrank=0, effectiveRank=18, raw=7.000, округлено=7
   Обработан germ_battleship_baden (премиум): silver=0, exp=None, br=7
-  Обрабатываем премиумный юнит: germ_sub_type_7 (status=premium, have_prem_flag=True)
-  Премиумный юнит germ_sub_type_7: silver=0, exp=None (обнулено)
-    БР расчет: economicRank=8, addMrank=0, effectiveRank=8, raw=3.667, округлено=3.7
-  Обработан germ_sub_type_7 (премиум): silver=0, exp=None, br=3.7
   Обрабатываем премиумный юнит: germ_destroyer_class1939_t31 (status=premium, have_prem_flag=False)
   Премиумный юнит germ_destroyer_class1939_t31: silver=0, exp=None (обнулено)
     БР расчет: economicRank=9, addMrank=0, effectiveRank=9, raw=4.000, округлено=4
@@ -3663,8 +3667,9 @@
   Обработан il_28: silver=300000, exp=105000, br=8
     БР расчет: economicRank=21, addMrank=0, effectiveRank=21, raw=8.000, округлено=8
   Обработан il_28sh: silver=340000, exp=61000, br=8
-    БР расчет: economicRank=24, addMrank=0, effectiveRank=24, raw=9.000, округлено=9
-  Обработан yak_130_early: silver=480000, exp=170000, br=9
+    БР расчет: economicRank=24, addMrank=4, effectiveRank=28, raw=10.333, округлено=10.3
+    Модификации с addMrank для yak_130_early: su_kab_tv (+4 к economicRank)
+  Обработан yak_130_early: silver=480000, exp=170000, br=10.3
     БР расчет: economicRank=28, addMrank=0, effectiveRank=28, raw=10.333, округлено=10.3
   Обработан su_25: silver=530000, exp=190000, br=10.3
     БР расчет: economicRank=31, addMrank=0, effectiveRank=31, raw=11.333, округлено=11.3
@@ -8235,7 +8240,7 @@
   Премиумный юнит mirage_milan: silver=0, exp=None (обнулено)
     БР расчет: economicRank=26, addMrank=0, effectiveRank=26, raw=9.667, округлено=9.7
   Обработан mirage_milan (премиум): silver=0, exp=None, br=9.7
-  Обрабатываем премиумный юнит: nf_5a_netherlands (status=premium, have_prem_flag=True)
+  Обрабатываем премиумный юнит: nf_5a_netherlands (status=premium, have_prem_flag=False)
   Премиумный юнит nf_5a_netherlands: silver=0, exp=None (обнулено)
     БР расчет: economicRank=29, addMrank=0, effectiveRank=29, raw=10.667, округлено=10.7
   Обработан nf_5a_netherlands (премиум): silver=0, exp=None, br=10.7
@@ -9245,13 +9250,13 @@
     БР расчет: economicRank=32, addMrank=0, effectiveRank=32, raw=11.667, округлено=11.7
   Обработан mig_21_2000_iaf (премиум): silver=0, exp=None, br=11.7
 Статистика обработки wpcost:
-  Найдено и обработано: 3286
-  Из них премиумных (с обнуленными silver/exp): 1012
+  Найдено и обработано: 3287
+  Из них премиумных (с обнуленными silver/exp): 1013
   Не найдено в wpcost (пропущено): 400
-  Всего ID из shop.csv: 3686
-Данные wpcost (3286 записей) сохранены в wpcost.csv
+  Всего ID из shop.csv: 3687
+Данные wpcost (3287 записей) сохранены в wpcost.csv
 Статистика данных:
   Записей с опытом (exp): 2192
   Записей с fallback БР (1.0): 157
-  Всего записей: 3286
+  Всего записей: 3287
 Парсинг wpcost завершен успешно! Создан файл wpcost.csv

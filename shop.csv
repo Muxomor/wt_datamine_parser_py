@@ -467,6 +467,7 @@ us_cruiser_new_orleans_class,4,usa,Большой флот,vehicle,standard,2,1,
 us_cruiser_baltimore_class_pittsburgh,5,usa,Большой флот,vehicle,standard,2,0,us_cruiser_new_orleans_class,,False
 us_cruiser_oregon_class,5,usa,Большой флот,vehicle,standard,2,1,us_cruiser_baltimore_class_pittsburgh,,False
 us_battlecruiser_alaska_class,6,usa,Большой флот,vehicle,standard,2,0,us_cruiser_oregon_class,,False
+us_sub_tang,3,usa,Большой флот,vehicle,standard,3,0,,,True
 us_destroyer_clemson_welborn_c_wood,1,usa,Большой флот,vehicle,premium,0,0,,,False
 us_destroyer_bagley_class_helm,2,usa,Большой флот,vehicle,premium,0,0,,,False
 us_destroyer_mitscher_wilkinson,2,usa,Большой флот,vehicle,premium,0,1,,,False
@@ -1006,6 +1007,7 @@ germ_battlecruiser_von_der_tann,5,germany,Большой флот,vehicle,standa
 germ_battlecruiser_derfflinger,5,germany,Большой флот,vehicle,standard,1,1,germ_battlecruiser_von_der_tann,,False
 germ_battlecruiser_ersatz_yorck,6,germany,Большой флот,vehicle,standard,1,0,germ_battlecruiser_derfflinger,,False
 germ_battleship_scharnhorst,6,germany,Большой флот,vehicle,standard,1,1,germ_battlecruiser_ersatz_yorck,,False
+germ_sub_type_21,3,germany,Большой флот,vehicle,standard,2,0,,,True
 germ_destroyer_class1924_iltis,1,germany,Большой флот,vehicle,premium,0,0,,,False
 germ_destroyer_class1924_jaguar1941,2,germany,Большой флот,vehicle,premium,0,0,,,True
 germ_destroyer_fletcher_zerstorer4,2,germany,Большой флот,vehicle,premium,0,1,,,False
@@ -1017,7 +1019,6 @@ germ_battleship_nassau,5,germany,Большой флот,vehicle,premium,0,0,,,F
 germ_battleship_ostfriesland,5,germany,Большой флот,vehicle,premium,0,1,,,True
 germ_battleship_gneisenau_380mm,6,germany,Большой флот,vehicle,premium,0,0,,,True
 germ_battleship_baden,6,germany,Большой флот,vehicle,premium,0,1,,,True
-germ_sub_type_7,2,germany,Большой флот,vehicle,premium,1,0,,,True
 germ_destroyer_class1939_t31,3,germany,Большой флот,vehicle,premium,1,0,,,False
 germ_destroyer_class1936a_z25,3,germany,Большой флот,vehicle,premium,1,1,,,True
 germ_cruiser_admiral_scheer,4,germany,Большой флот,vehicle,premium,1,0,,,False
@@ -3269,7 +3270,7 @@ douglas_ad_4na_france,4,france,Авиация,vehicle,premium,0,1,,,False
 sea_hawk_fga50_netherlands,5,france,Авиация,vehicle,premium,0,0,,,False
 so_4050_vautour_2n,6,france,Авиация,vehicle,premium,0,0,,,False
 mirage_milan,6,france,Авиация,vehicle,premium,0,1,,,False
-nf_5a_netherlands,7,france,Авиация,vehicle,premium,0,0,,,True
+nf_5a_netherlands,7,france,Авиация,vehicle,premium,0,0,,,False
 mirage_f1c_200,7,france,Авиация,vehicle,premium,0,1,,,True
 f_16a_block_5_netherlands,8,france,Авиация,vehicle,premium,0,0,,,True
 f_16a_block_15_ocu_belgium,8,france,Авиация,vehicle,premium,0,1,,,True
